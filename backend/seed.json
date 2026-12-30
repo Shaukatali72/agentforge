@@ -1,0 +1,34 @@
+[
+  {
+    "id": "WF-01",
+    "title": "Bug triage",
+    "subtitle": "Prompt v1 \u00b7 Classification",
+    "status": "Ready",
+    "value": 0,
+    "detail": "bug, severity, reproduction"
+  },
+  {
+    "id": "WF-02",
+    "title": "Release notes",
+    "subtitle": "Prompt v2 \u00b7 Summarization",
+    "status": "Ready",
+    "value": 0,
+    "detail": "features, fixes, migration"
+  },
+  {
+    "id": "WF-03",
+    "title": "Document handoff",
+    "subtitle": "Prompt v1 \u00b7 Extraction",
+    "status": "Ready",
+    "value": 0,
+    "detail": "owner, deadline, deliverable"
+  },
+  {
+    "id": "WF-04",
+    "title": "Review gate",
+    "subtitle": "Prompt v3 \u00b7 Quality check",
+    "status": "Ready",
+    "value": 0,
+    "detail": "tests, risks, rollback"
+  }
+]

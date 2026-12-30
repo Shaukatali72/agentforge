@@ -1,0 +1,10 @@
+{
+  "name": "AgentForge",
+  "actionType": "evaluate",
+  "statuses": [
+    "Ready",
+    "Needs review",
+    "Passed"
+  ],
+  "statusDone": "Passed"
+}
